@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe Lane Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffccf9, #ffd6a5, #caffbf, #9bf6ff);
+      background-size: 300% 300%;
+      animation: gradientShift 10s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    section {
+      padding-top: 140px;
+      padding-bottom: 100px;
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-3xl font-extrabold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+        Luxe Lane Events
+      </h1>
+      <div class="space-x-6 text-lg font-semibold">
+        <a href="#home" class="hover:text-pink-600">Home</a>
+        <a href="#products" class="hover:text-pink-600">Products & Services</a>
+        <a href="#mission" class="hover:text-pink-600">Mission & Vision Statement</a>
+        <a href="#pricing" class="hover:text-pink-600">Pricing</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="max-w-4xl mx-auto text-center">
+    <h2 class="text-5xl font-extrabold text-purple-600 mb-4">Welcome to Luxe Lane Events 🎉</h2>
+    <p class="text-lg leading-relaxed">
+      <span class="text-pink-600 font-bold">Luxe Lane Events</span> is a creative events decoration service founded in 2025 by a team of six passionate professionals with backgrounds in design, event planning, and hospitality.
+      Based in <span class="text-purple-600 font-semibold">Belmopan</span>, we specialize in transforming ordinary venues into extraordinary experiences for weddings, corporate events, and private parties.
+    </p>
+  </section>
+
+  <!-- Products & Services Section -->
+  <section id="products" class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-extrabold text-purple-700 mb-8">Products & Services</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-bold">🎊 Event Decor & Setup</h3>
+        <p>Complete decoration for weddings, parties, and special events.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-bold">✨ Interior Decorating</h3>
+        <p>Transform indoor spaces with elegant design solutions.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-bold">💐 Floral Arrangements</h3>
+        <p>Beautiful custom floral designs for any occasion.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-bold">🪩 Decor Item Rentals</h3>
+        <p>Wide selection of premium decoration items for rent.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-bold">🎀 Custom Backdrops</h3>
+        <p>Unique table designs and themed decorations.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-bold">📋 Consulting & Planning</h3>
+        <p>Professional design consultation and event planning.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision Section -->
+  <section id="mission" class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl font-extrabold text-purple-700 mb-6">Mission & Vision Statement</h2>
+    
+    <!-- Mission -->
+    <h3 class="text-2xl font-bold text-pink-600 mb-2">Mission Statement</h3>
+    <p class="text-lg leading-relaxed mb-6">
+      At <span class="font-bold text-pink-600">Luxe Lane Events</span>, our mission is to elevate celebrations by delivering exceptional, tailored decoration services that transform ordinary spaces into extraordinary experiences. We are committed to collaborating closely with clients to exceed their expectations, fostering joy, creativity, and unforgettable memories through innovative designs and a passionate execution.
+    </p>
+    
+    <!-- Vision -->
+    <h3 class="text-2xl font-bold text-purple-600 mb-2">Vision Statement</h3>
+    <p class="text-lg leading-relaxed">
+      To become the premier events decoration service in our region, a place known for creating jaw-dropping setups that mix stunning artistry with eco-friendly touches and personal touch. We're here to empower our clients to build memories they'll cherish forever, while we lead the way in the industry with fresh ideas and a focus on what really matters to people.
+    </p>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="max-w-5xl mx-auto text-center">
+    <h2 class="text-4xl font-extrabold text-purple-700 mb-6">Pricing</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-2xl font-bold text-pink-600">Basic</h3>
+        <p class="text-lg mt-2">$500 - Small gatherings</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg border-2 border-pink-500">
+        <h3 class="text-2xl font-bold text-purple-600">Standard</h3>
+        <p class="text-lg mt-2">$1,000 - Medium events</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <h3 class="text-2xl font-bold text-pink-600">Premium</h3>
+        <p class="text-lg mt-2">$2,000+ - Weddings & Corporate Events</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-6 bg-white bg-opacity-80 backdrop-blur-md shadow-inner">
+    <p class="text-gray-600 font-medium">© 2025 Luxe Lane Events — Crafted with 💖 in Belize</p>
+  </footer>
+
+</body>
+</html>
